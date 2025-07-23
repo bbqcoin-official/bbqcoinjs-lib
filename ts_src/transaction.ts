@@ -4,7 +4,7 @@ import {
   reverseBuffer,
   varuint,
 } from './bufferutils';
-import { CHAIN_ID } from './constants';
+//import { CHAIN_ID } from './constants';
 import * as bcrypto from './crypto';
 import * as bscript from './script';
 import { OPS as opcodes } from './script';
@@ -343,7 +343,8 @@ export class Transaction {
     buffer.writeInt32LE(hashType, buffer.length - 4);
     txTmp.__toBuffer(buffer, 0, false);
 
-    const hash = bcrypto.hash256(Buffer.concat([CHAIN_ID, buffer]));
+    //const hash = bcrypto.hash256(Buffer.concat([CHAIN_ID, buffer]));
+    const hash = bcrypto.hash256(buffer);
     return hash;
   }
 
@@ -593,7 +594,8 @@ export class Transaction {
     bufferWriter.writeUInt32(this.locktime);
     bufferWriter.writeUInt32(hashType);
 
-    const hash = bcrypto.hash256(Buffer.concat([CHAIN_ID, tbuffer]));
+    //const hash = bcrypto.hash256(Buffer.concat([CHAIN_ID, tbuffer]));
+    const hash = bcrypto.hash256(tbuffer)
     return hash;
   }
 

@@ -46,7 +46,7 @@ export function p2ms(a: Payment, opts?: PaymentOpts): Payment {
     a,
   );
 
-  const network = networks.luckycoin;
+  const network = networks.bbqcoin;
   const o: Payment = { network };
 
   let chunks: Stack = [];

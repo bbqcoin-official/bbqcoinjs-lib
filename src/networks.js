@@ -1,14 +1,25 @@
 'use strict';
 Object.defineProperty(exports, '__esModule', { value: true });
-exports.luckycoin = void 0;
-exports.luckycoin = {
-  messagePrefix: '\u0018Luckycoin Signed Message:\n',
-  bech32: 'lky',
+exports.bbqcoin = void 0;
+exports.bbqcoin = {
+  messagePrefix: '\u0018BBQcoin Signed Message:\n',
+  bech32: 'bbq',
   bip32: {
     public: 0x0488b21e,
     private: 0x0488ade4,
   },
-  pubKeyHash: 47,
-  scriptHash: 5,
-  wif: 176,
+  pubKeyHash: 85,
+  scriptHash: 6,
+  wif: 213,
+};
+exports.testnet = {
+  messagePrefix: '\u0018BBQcoin Signed Message:\n',
+  bech32: 'tbq',
+  bip32: {
+    public: 0x0488b21e,
+    private: 0x0488ade4,
+  },
+  pubKeyHash: 85,
+  scriptHash: 6,
+  wif: 213,
 };

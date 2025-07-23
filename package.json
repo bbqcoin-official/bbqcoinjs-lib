@@ -1,15 +1,15 @@
 {
-  "name": "luckycoinjs-lib",
-  "version": "0.0.3",
-  "description": "Fork of bitcoinjs-lib for LuckyCoin",
+  "name": "bbqcoinjs-lib",
+  "version": "0.0.2",
+  "description": "Fork of bitcoinjs-lib for BbqCoin",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
   "engines": {
     "node": ">=8.0.0"
   },
   "keywords": [
-    "lukycoinjs",
-    "lukycoin",
+    "bbqcoinjs",
+    "bbqcoin",
     "browserify",
     "javascript"
   ],
@@ -42,7 +42,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bitcoinjs/bitcoinjs-lib.git"
+    "url": "https://github.com/blackluv/bbqcoinjs-lib.git"
   },
   "files": [
     "src"

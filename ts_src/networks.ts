@@ -14,14 +14,26 @@ interface Bip32 {
   private: number;
 }
 
-export const luckycoin: Network = {
-  messagePrefix: '\u0018Luckycoin Signed Message:\n',
-  bech32: 'lky', // Not activated before V3
+export const bbqcoin: Network = {
+  messagePrefix: '\u0018BBQcoin Signed Message:\n',
+  bech32: 'bbq', // Not activated before V3
   bip32: {
     public: 0x0488b21e,
     private: 0x0488ade4,
   },
-  pubKeyHash: 47,
-  scriptHash: 5,
-  wif: 176,
+  pubKeyHash: 85,
+  scriptHash: 6,
+  wif: 213,
+};
+
+exports.testnet = {
+  messagePrefix: '\u0018BBQcoin Signed Message:\n',
+  bech32: 'tbq',
+  bip32: {
+    public: 0x0488b21e,
+    private: 0x0488ade4,
+  },
+  pubKeyHash: 85,
+  scriptHash: 6,
+  wif: 213,
 };

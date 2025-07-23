@@ -45,7 +45,7 @@ export function p2pkh(a: Payment, opts?: PaymentOpts): Payment {
     return bscript.decompile(a.input!);
   }) as StackFunction;
 
-  const network = networks.luckycoin;
+  const network = networks.bbqcoin;
   const o: Payment = { name: 'p2pkh', network };
 
   lazy.prop(o, 'address', () => {
